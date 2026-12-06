@@ -1,0 +1,514 @@
+@startuml
+hide circle
+hide empty members
+skinparam linetype ortho
+class "Manhattan (World Map)" 
+"Manhattan (World Map)" --> "Carnegie Hall NoRq"
+"Manhattan (World Map)" --> "NYPD #17 NoRq"
+"Manhattan (World Map)" --> "Central Park NoRq"
+"Manhattan (World Map)" --> "Soho NoRq"
+"Manhattan (World Map)" --> "Hospital NoRq"
+"Manhattan (World Map)" --> "Chinatown NoRq|Cmbt+GK"
+"Manhattan (World Map)" --> "Subway Cmbt+PK|GK"
+"Manhattan (World Map)" --> "Warehouse NoRq"
+"Manhattan (World Map)" --> "Museum NoRq"
+"Manhattan (World Map)" --> "Chrysler BLDG Key 1"
+class "Carnegie Hall NoRq" 
+"Carnegie Hall NoRq" : {field} Carnegie Hall - F1 Backstage Chest
+"Carnegie Hall NoRq" --> "Carnegie Hall Cmbt"
+class "NYPD #17 NoRq" 
+"NYPD #17 NoRq" : {field} NYPD #17 - D2 1F Baker's Office Baker Permit 1
+"NYPD #17 NoRq" : {field} NYPD #17 - D2 1F Locker Room Right Locker
+"NYPD #17 NoRq" : {field} NYPD #17 - D2 1F Locker Room Center Locker
+"NYPD #17 NoRq" : {field} NYPD #17 - D2 1F Conference Room Baker Permit 2
+"NYPD #17 NoRq" : {field} NYPD #17 - D2 B1 Weapons Department M16A1
+"NYPD #17 NoRq" --> "NYPD #17 LK"
+"NYPD #17 NoRq" --> "NYPD #17 SK"
+"NYPD #17 NoRq" --> "NYPD #17 SJ"
+class "Central Park NoRq" 
+"Central Park NoRq" : {field} Central Park - Entrance Car Chest
+"Central Park NoRq" : {field} Central Park - Entrance Snake Chest
+"Central Park NoRq" --> "Central Park Cmbt"
+class "Soho NoRq" 
+"Soho NoRq" : {field} Soho - Apartment Interior Chest
+"Soho NoRq" : {field} Soho - Apartment Exterior Trash Card
+"Soho NoRq" : {field} Soho - Pharmacy Aisle 3 Medicine Chest
+"Soho NoRq" : {field} Soho - Pharmacy Aisle 5 Revive Chest
+"Soho NoRq" : {field} Soho - Pharmacy Backroom Left Chest
+"Soho NoRq" : {field} Soho - Pharmacy Backroom Right Chest
+"Soho NoRq" : {field} Soho - Pharmacy Aisle 1 Left Shelf
+"Soho NoRq" : {field} Soho - Pharmacy Aisle 3 Far Back Shelf
+"Soho NoRq" : {field} Soho - Pharmacy Behind Phone Counter
+"Soho NoRq" : {field} Soho - Pharmacy Aisle 4 Right Shelf
+"Soho NoRq" --> "Soho WM"
+class "Hospital NoRq" 
+"Hospital NoRq" : {field} Hospital - 1F Outside Maeda's Mayoke
+"Hospital NoRq" : {field} Hospital - 1F Lobby Corner Ammo Chest
+"Hospital NoRq" : {field} Hospital - 1F Lobby Closet Chest
+"Hospital NoRq" : {field} Hospital - B1 Storage Upper Chest
+"Hospital NoRq" : {field} Hospital - B1 Storage Lower Chest
+"Hospital NoRq" : {field} Hospital - B1 Storage Shelf Fuse Sparkle
+"Hospital NoRq" : {field} Hospital - B1 Save Office Chest
+"Hospital NoRq" : {field} Hospital - B1 Save Office Key Drawer
+"Hospital NoRq" : {field} Hospital - B1 Morgue Chest
+"Hospital NoRq" --> "Hospital GC"
+"Hospital NoRq" --> "Hospital BC"
+"Hospital NoRq" --> "Hospital Cmbt"
+class "Chinatown NoRq|Cmbt+GK" 
+"Chinatown NoRq|Cmbt+GK" : {field} Chinatown - Near Entrance Left Chest
+"Chinatown NoRq|Cmbt+GK" : {field} Chinatown - Near Entrance Right Chest
+"Chinatown NoRq|Cmbt+GK" --> "Chinatown Cmbt|Cmbt+GK"
+class "Subway Cmbt+PK|GK" 
+"Subway Cmbt+PK|GK" : {field} Subway - Platform (Save) Bench Chest
+"Subway Cmbt+PK|GK" : {field} Subway - Platform (Save) Phone Chest
+"Subway Cmbt+PK|GK" : {field} Subway - Exit Stairway Chest
+"Subway Cmbt+PK|GK" --> "Subway Cmbt+PK|Cmbt+GK"
+class "Warehouse NoRq" 
+"Warehouse NoRq" : {field} Warehouse - Outside Left Chest (Hidden)
+"Warehouse NoRq" : {field} Warehouse - Outside Right Chest
+"Warehouse NoRq" : {field} Warehouse - Entrance Forklift Chest
+"Warehouse NoRq" --> "Warehouse Cmbt"
+class "Museum NoRq" 
+"Museum NoRq" : {field} Museum - 1F Klamp Pursuit East Exhibit Chest
+"Museum NoRq" : {field} Museum - 1F Klamp Pursuit West Exhibit Chest
+"Museum NoRq" : {field} Museum - 1F Rainforest Exhibit Quiz
+"Museum NoRq" : {field} Museum - 1F Rainforest Employee Hallway Quiz
+"Museum NoRq" : {field} Museum - 1F Rainforest Employee Hallway Chest
+"Museum NoRq" : {field} Museum - 1F Stingy Scorpion Hall Quiz
+"Museum NoRq" : {field} Museum - 1F T-Rex Left Chest
+"Museum NoRq" : {field} Museum - 1F T-Rex Right Chest
+"Museum NoRq" --> "Museum Cmbt"
+class "Chrysler BLDG Key 1" 
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-01 Offense
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-01 Cr Evade
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-01 Tool
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-01 USP-2
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-02 Tool A
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-02 M1911A4
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-02 Tool B
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-02 Sp Vest 2
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-03 M16A2
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-03 Tool
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-03 Cr Evade
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-04 PE
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-04 Kv Jacket
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-04 M79-4
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-05 P38 T Card
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-05 P228
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-05 PE
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-05 Cr Evade
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-06 Sv Jacket
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-06 Cr Evade
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-07 PE
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-07 P226
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-07 Defense
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-08 Range
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-08 Bullet Cap
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-08 Rocket
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-08 Tool
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-09 Bullet Cap
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-09 Offense A
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - Treasurebox Set 1-09 Offense B
+"Chrysler BLDG Key 1" : {field} Chrysler BLDG - 10F Spiderwoman EX Boss Drop
+"Chrysler BLDG Key 1" --> "Chrysler BLDG Key 2"
+class "Carnegie Hall Cmbt" 
+"Carnegie Hall Cmbt" : {field} Carnegie Hall - B1 Save Room Chest
+"Carnegie Hall Cmbt" : {field} Carnegie Hall - B1 Save Room Theater Corpse
+"Carnegie Hall Cmbt" : {field} Carnegie Hall - B1 Clown Locker Room Locker
+"Carnegie Hall Cmbt" : {field} Carnegie Hall - B1 Burned Pair Locker Room Locker
+"Carnegie Hall Cmbt" --> "Carnegie Hall Cmbt+TK"
+"Carnegie Hall Cmbt" --> "Carnegie Hall Cmbt+RK"
+class "NYPD #17 LK" 
+"NYPD #17 LK" : {field} NYPD #17 - D2 1F Locker Room Locked Locker
+class "NYPD #17 SK" 
+"NYPD #17 SK" : {field} NYPD #17 - D2 B1 Weapons Storage Left Chest
+"NYPD #17 SK" : {field} NYPD #17 - D2 B1 Weapons Storage Center Chest
+"NYPD #17 SK" : {field} NYPD #17 - D2 B1 Weapons Storage Right Chest
+class "NYPD #17 SJ" 
+"NYPD #17 SJ" : {field} NYPD #17 - D3 1F Entrance Maeda's Hamaya
+"NYPD #17 SJ" : {field} NYPD #17 - D3 1F Main Hall Cop's Ammo
+"NYPD #17 SJ" : {field} NYPD #17 - D3 1F Locker Room Right Locker
+"NYPD #17 SJ" : {field} NYPD #17 - D3 1F Locker Room Cop's Ammo
+"NYPD #17 SJ" : {field} NYPD #17 - D3 B1 Weapons Department Torres's Gun
+"NYPD #17 SJ" : {field} NYPD #17 - D3 B1 Kennel Cathy's Ammo
+"NYPD #17 SJ" --> "NYPD #17 Cmbt+SJ"
+class "Central Park Cmbt" 
+"Central Park Cmbt" : {field} Central Park - Front Gate Left Chest
+"Central Park Cmbt" : {field} Central Park - Front Gate Right Chest
+"Central Park Cmbt" : {field} Central Park - Courtyard Left Gun Chest
+"Central Park Cmbt" : {field} Central Park - Courtyard Right Tool Chest
+"Central Park Cmbt" : {field} Central Park - Office Key Drawer
+"Central Park Cmbt" : {field} Central Park - Office Cabinet
+"Central Park Cmbt" : {field} Central Park - Back Courtyard Ammo Chest
+"Central Park Cmbt" : {field} Central Park - Figure 8 Right Chest
+"Central Park Cmbt" : {field} Central Park - Figure 8 Left Chest
+"Central Park Cmbt" --> "Central Park Cmbt+ZK"
+class "Soho WM" 
+"Soho WM" : {field} Soho - Sam's Gun Shop Upper Left Chest
+"Soho WM" : {field} Soho - Sam's Gun Shop Upper Right Chest
+"Soho WM" : {field} Soho - Sam's Gun Shop Behind Counter Chest
+"Soho WM" : {field} Soho - Sam's Gun Shop Lower Right Chest
+"Soho WM" : {field} Soho - Sam's Gun Shop Green Box
+"Soho WM" : {field} Soho - Sam's Gun Shop Red Box
+"Soho WM" : {field} Soho - Sam's Gun Shop Shotgun Rack
+"Soho WM" : {field} Soho - Sam's Gun Shop Rifle Rack
+class "Hospital GC" 
+"Hospital GC" : {field} Hospital - 1F Green Hallway Chest
+"Hospital GC" --> "Hospital Cmbt+GC"
+class "Hospital BC" 
+"Hospital BC" : {field} Hospital - B1 Blue Hallway 50/50 Chest
+"Hospital BC" : {field} Hospital - B1 Collapsed Back Stairway Sparkle
+"Hospital BC" : {field} Hospital - B1 Sterilization Room Left Chest
+"Hospital BC" --> "Hospital Cmbt+BC"
+class "Hospital Cmbt" 
+"Hospital Cmbt" : {field} Hospital - 1F Emergency Room Chest
+"Hospital Cmbt" : {field} Hospital - 1F Flashback Room Chest
+"Hospital Cmbt" : {field} Hospital - 1F Flashback Room Nurse
+"Hospital Cmbt" --> "Hospital Cmbt+AK"
+class "Chinatown Cmbt|Cmbt+GK" 
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Antique Shop Exterior (Save) Lower Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Antique Shop Exterior (Save) Upper Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Antique Shop Interior Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Antique Shop Interior Shelf
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - End of the Street Maeda's Narita
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - End of the Street Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth A-04 Super Tool Sparkle
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth B-01 Medicine 4 Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth B-03 Cure-D Sparkle
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth B-06 Ammo Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth C-02 Cr Protector Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth C-06 Range Sparkle
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth D-03 M203-3 Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth D-08 M870 Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth D-11 Off or Def Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth E-04 Medicine 3 Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth E-10 Tool Sparkle
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Labyrinth F-09 Offense Chest
+"Chinatown Cmbt|Cmbt+GK" : {field} Chinatown - Sewers Exit Catwalk Club 3 Chest
+"Chinatown Cmbt|Cmbt+GK" --> "Chinatown Boss|Boss+GK"
+"Chinatown Cmbt|Cmbt+GK" --> "Chinatown Cmbt|GK"
+class "Subway Cmbt+PK|Cmbt+GK" 
+"Subway Cmbt+PK|Cmbt+GK" : {field} Subway - Left Mole Tunnel Chest
+"Subway Cmbt+PK|Cmbt+GK" --> "Subway Boss+PK|Boss+GK"
+class "Warehouse Cmbt" 
+"Warehouse Cmbt" : {field} Warehouse - Tom and Jerry Chest
+"Warehouse Cmbt" : {field} Warehouse - Tom and Jerry Key Sparkle
+"Warehouse Cmbt" : {field} Warehouse - Save Room Ladder Chest
+"Warehouse Cmbt" : {field} Warehouse - Save Room Upper Ground Chest
+"Warehouse Cmbt" : {field} Warehouse - Save Room Lower Ground Chest
+"Warehouse Cmbt" --> "Warehouse Cmbt+WK"
+class "Museum Cmbt" 
+"Museum Cmbt" : {field} Museum - 1F Klamp Pursuit Troodon Hall Right Chest
+"Museum Cmbt" : {field} Museum - 1F Klamp Pursuit Troodon Hall Left Chest
+"Museum Cmbt" : {field} Museum - 1F Rainforest Storage Room Lower Right Chest
+"Museum Cmbt" : {field} Museum - 1F Rainforest Storage Room Lower Center Chest
+"Museum Cmbt" : {field} Museum - 1F Rainforest Storage Room Upper Chest
+"Museum Cmbt" : {field} Museum - 1F Rainforest Storage Room Hidden Closet Right Chest
+"Museum Cmbt" : {field} Museum - 1F Rainforest Storage Room Hidden Closet Left Chest
+"Museum Cmbt" : {field} Museum - 1F Tribal Staircase Chest
+"Museum Cmbt" : {field} Museum - 1F Stone Head Room Ladder Access Chest
+"Museum Cmbt" : {field} Museum - 1F Fire Escape Stat Chest
+"Museum Cmbt" : {field} Museum - 2F Gemstone Staircase Quiz
+"Museum Cmbt" : {field} Museum - 2F Gemstone Staircase Right Chest
+"Museum Cmbt" : {field} Museum - 2F Gemstone Staircase Left Chest
+"Museum Cmbt" : {field} Museum - 3F Fire Escape Rocket Chest
+"Museum Cmbt" : {field} Museum - 3F Hall of Evolution Quiz
+"Museum Cmbt" : {field} Museum - 2F Festive Lobby Revive Chest
+"Museum Cmbt" : {field} Museum - 3F Pterodactyl Ambush Hall Chest
+"Museum Cmbt" : {field} Museum - 3F Stegosaurus Room Chest
+"Museum Cmbt" : {field} Museum - 2F Museum Shop Tents Upper Chest
+"Museum Cmbt" : {field} Museum - 2F Museum Shop Tents Lower Chest
+"Museum Cmbt" : {field} Museum - 2F Security Office Chest
+"Museum Cmbt" : {field} Museum - 4F Security Storage Lower Right Chest
+"Museum Cmbt" : {field} Museum - 4F Security Storage Lower Left Chest
+"Museum Cmbt" : {field} Museum - 4F Security Storage Upper Left Chest
+"Museum Cmbt" : {field} Museum - 4F Security Storage Center Chest
+"Museum Cmbt" : {field} Museum - 2F Klamp's Office Maeda's Gun
+"Museum Cmbt" : {field} Museum - 2F Klamp's Office Klamp's Key
+"Museum Cmbt" : {field} Museum - 4F Forgotten Landing Full Recover Chest
+"Museum Cmbt" --> "Museum Cmbt+KK"
+class "Chrysler BLDG Key 2" 
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-01 Cr Jacket
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-01 Defense
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-02 Tool
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-03 Tool A
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-03 Tool B
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-03 M203-5
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-04 Tool
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-04 M96
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-04 Bullet Cap
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-05 Kasul T Card
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-05 Offense
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-05 Rocket
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-06 Super Tool
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-06 Club 4
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-06 Defense
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-07 AM44
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-07 P229
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-08 PE
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-08 Sp Suit 1
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-09 Full UZ
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-09 Range
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-09 Bhawk T Card
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-10 Kv Suit 1
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - Treasurebox Set 2-10 Tool
+"Chrysler BLDG Key 2" : {field} Chrysler BLDG - 20F Alligators EX Boss Drops
+"Chrysler BLDG Key 2" --> "Chrysler BLDG Key 3"
+class "Carnegie Hall Cmbt+TK" 
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Diary Room Diary Key
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Diary Room Closet
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Parrot Room Closet
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Prop Room Front Chest
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Prop Room Hidden Chest
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Prop Room Rat Cabinet
+"Carnegie Hall Cmbt+TK" : {field} Carnegie Hall - B1 Backstage Storage Chest
+class "Carnegie Hall Cmbt+RK" 
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Stairway Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Ghost Girl Back Left Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Ghost Girl Back Right Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Ghost Girl Front Left Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Hidden Chest Room Left Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Hidden Chest Room Center Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Hidden Chest Room Right Chest
+"Carnegie Hall Cmbt+RK" : {field} Carnegie Hall - Sewers Hidden Chest Room Valve Chest
+"Carnegie Hall Cmbt+RK" --> "Carnegie Hall Boss+RK"
+class "NYPD #17 Cmbt+SJ" 
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 1F Main Hall Nix's Ammo
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 1F Save Room Warner's Ammo
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 1F Conference Room Spider Chest
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Barred Staircase Cop's Ammo
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Holding Cells Left Chest
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Holding Cells Right Chest
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Interrogation Room Chest
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Interrogation Room Table Sparkle
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Save Office Desk Chest
+"NYPD #17 Cmbt+SJ" : {field} NYPD #17 - D3 2F Save Office Floor Chest
+"NYPD #17 Cmbt+SJ" --> "NYPD #17 Boss+SJ"
+class "Central Park Cmbt+ZK" 
+"Central Park Cmbt+ZK" : {field} Central Park - Office Locked Cupboard
+"Central Park Cmbt+ZK" : {field} Central Park - Snake Exhibit Upper Right Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Snake Exhibit Lower Left Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Snake Exhibit Lower Right Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Gazebo Left Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Gazebo Right Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Behind Gazebo (Save) Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Forest Maze West Mythical Tool Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Forest Maze Bridge Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Forest Maze Dock Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Forest Maze East Backup Tool Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Under Bush Bridge Left Stat Chest
+"Central Park Cmbt+ZK" : {field} Central Park - Under Bush Bridge Right YOLO Tool Chest
+"Central Park Cmbt+ZK" --> "Central Park Boss+ZK"
+class "Hospital Cmbt+GC" 
+"Hospital Cmbt+GC" : {field} Hospital - 1F Nitrogen Storage Chest
+"Hospital Cmbt+GC" : {field} Hospital - 1F Nitrogen Storage King Bacterium Drop
+class "Hospital Cmbt+BC" 
+"Hospital Cmbt+BC" : {field} Hospital - B1 Sterilization Room Right Chest
+"Hospital Cmbt+BC" : {field} Hospital - B1 Sterilization Room Fuse Sparkle
+"Hospital Cmbt+BC" --> "Hospital Cmbt+BC+3F"
+class "Hospital Cmbt+AK" 
+"Hospital Cmbt+AK" : {field} Hospital - B1 Autopsy Lower Chest
+"Hospital Cmbt+AK" : {field} Hospital - B1 Autopsy Upper Chest
+"Hospital Cmbt+AK" : {field} Hospital - B1 Crematory Corner Chest
+"Hospital Cmbt+AK" : {field} Hospital - B1 Crematory Fuse Sparkle
+"Hospital Cmbt+AK" : {field} Hospital - B1 Crematory Cardkey Corpse
+class "Chinatown Boss|Boss+GK" 
+"Chinatown Boss|Boss+GK" : {field} Chinatown - Pump Station Exterior Alligator Chest
+class "Chinatown Cmbt|GK" 
+"Chinatown Cmbt|GK" : {field} Chinatown - Pump Station Exterior Catwalk Chest
+"Chinatown Cmbt|GK" : {field} Chinatown - Pump Station Control Room Chest
+"Chinatown Cmbt|GK" --> "Subway Cmbt+PK|GK"
+class "Subway Boss+PK|Boss+GK" 
+"Subway Boss+PK|Boss+GK" : {field} Subway - Centipede Boss Drop
+"Subway Boss+PK|Boss+GK" : {field} Subway - Parked Passenger Car Right Chest
+"Subway Boss+PK|Boss+GK" : {field} Subway - Parked Passenger Car Left Chest
+"Subway Boss+PK|Boss+GK" : {field} Subway - Parked Passenger Car Lower Chest
+"Subway Boss+PK|Boss+GK" : {field} Subway - Bridge Cop's Gate Key
+class "Warehouse Cmbt+WK" 
+"Warehouse Cmbt+WK" : {field} Warehouse - Before Descent Lower Left Chest
+"Warehouse Cmbt+WK" : {field} Warehouse - Before Descent Upper Left Chest
+"Warehouse Cmbt+WK" : {field} Warehouse - Before Descent Upper Right Chest
+"Warehouse Cmbt+WK" --> "Warehouse Boss+WK"
+class "Museum Cmbt+KK" 
+"Museum Cmbt+KK" : {field} Museum - 2F Glass Exhibit Near Chocobo Quiz
+"Museum Cmbt+KK" --> "Museum Boss+KK"
+class "Chrysler BLDG Key 3" 
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-01 Tool
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-02 Tool A
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-02 PPKS T Card
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-02 Tool B
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-03 Bullet Cap
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-03 Tool
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-03 Super Tool
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-04 Super Tool
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-04 Cr Evade
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-04 Mark 23
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-05 Offense
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-05 Tool
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-05 M870-2
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-06 Type64
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-06 Defense
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-07 Cm Jacket
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-08 B Jacket 2
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-08 M1 T Card
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-08 Offense
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-09 Range
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-09 Cr Evade
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-10 Tool
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-10 Sv Suit 1
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - Treasurebox Set 3-10 M79-5
+"Chrysler BLDG Key 3" : {field} Chrysler BLDG - 30F Centipede EX Boss Drop
+"Chrysler BLDG Key 3" --> "Chrysler BLDG Key 4"
+class "Carnegie Hall Boss+RK" 
+"Carnegie Hall Boss+RK" : {field} Carnegie Hall - Sewers Alligator Boss Drop
+class "NYPD #17 Boss+SJ" 
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D3 3F Ambush Hall Cop's Locker Key
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D4 3F Medical Office Daniel's Ammo
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D3 3F Big Bad Wolf Boss Drop
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D3 3F Big Bad Wolf Chest
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D3 3F Big Bad Wolf Cop's Ammo
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D3 3F Big Bad Wolf's Backroom Chest
+"NYPD #17 Boss+SJ" : {field} NYPD #17 - D3 3F Kerberos Boss Drop
+"NYPD #17 Boss+SJ" --> "NYPD #17 Boss+SJ+Junk"
+"NYPD #17 Boss+SJ" --> "NYPD #17 Boss+SJ+12RT"
+class "Central Park Boss+ZK" 
+"Central Park Boss+ZK" : {field} Central Park - Carriage Eve Boss Drop
+class "Hospital Cmbt+BC+3F" 
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Research Lab Chest
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Research Lab Counter
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Research Lab Shelf
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Kennel Chest
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Roof Elevator Access Lower Chest
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Roof Elevator Access Upper Chest
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Roof Elevator Access Upper Sparkle
+"Hospital Cmbt+BC+3F" : {field} Hospital - 13F Roof Elevator Access Lower Sparkle
+"Hospital Cmbt+BC+3F" --> "Hospital Boss+BC+3F+EK"
+class "Warehouse Boss+WK" 
+"Warehouse Boss+WK" : {field} Warehouse - Giant Enemy Crab Boss Drop
+"Warehouse Boss+WK" : {field} Warehouse - Giant Enemy Crab Steamed Tool
+class "Museum Boss+KK" 
+"Museum Boss+KK" : {field} Museum - 3F Triceratops Boss Drop
+"Museum Boss+KK" : {field} Museum - 1F T-Rex Boss Drop
+"Museum Boss+KK" : {field} Museum - 2F Glass Exhibit Near Chocobo Left Chest Behind Glass
+"Museum Boss+KK" : {field} Museum - 2F Glass Exhibit Near Chocobo Right Chest Behind Glass
+"Museum Boss+KK" : {field} Museum - 3F Final Approach Quiz
+"Museum Boss+KK" : {field} Museum - 3F Final Approach Right Chest Behind Glass
+"Museum Boss+KK" : {field} Museum - 3F Final Approach Left Chest Behind Glass
+"Museum Boss+KK" --> "Statue of Liberty Boss"
+class "Chrysler BLDG Key 4" 
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-01 PSG-1
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-01 Tool
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-01 Full Cure
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-01 Bullet Cap
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-02 Cm Suit 1
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-02 Tool
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-02 Full Recover
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-03 Tool
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-03 Rocket
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-03 Defense
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-03 Sv Suit 2
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-04 MP5A5
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-04 MK5 T Card
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-04 Sp Armor 1
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-04 BAR T Card
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-05 Tool
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-06 MP44 T Card
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-07 MG42 T Card
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-07 Cr Evade
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-07 M1911A5
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-07 Defense
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-08 Maverick
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-08 Range
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-09 Kv Armor 1
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - Treasurebox Set 4-10 Tool
+"Chrysler BLDG Key 4" : {field} Chrysler BLDG - 40F Triceratops EX Boss Drop
+"Chrysler BLDG Key 4" --> "Chrysler BLDG Key 5"
+class "NYPD #17 Boss+SJ+Junk" 
+"NYPD #17 Boss+SJ+Junk" : {field} NYPD #17 - D4 B1 Weapons Department Leave It to Wayne
+class "NYPD #17 Boss+SJ+12RT" 
+"NYPD #17 Boss+SJ+12RT" : {field} NYPD #17 - D4 B1 Weapons Department Tool Kit
+"NYPD #17 Boss+SJ+12RT" --> "NYPD #17 Boss+SJ+14RT"
+class "Hospital Boss+BC+3F+EK" 
+"Hospital Boss+BC+3F+EK" : {field} Hospital - Roof Spiderwoman Boss Drop
+class "Statue of Liberty Boss" 
+"Statue of Liberty Boss" --> "Cruiser Boss"
+class "Chrysler BLDG Key 5" 
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-01 SAR
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-01 Tool
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-01 M29 T Card
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-02 M73 T Card
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-02 PE
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-02 Super Tool
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-02 AT4-1
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-03 Tool
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-03 Bullet Cap
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-04 Cr Suit 1
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-05 USP-3
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-06 Offense
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-06 Rocket
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-06 Cm Armor 1
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-06 Tool
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-06 Range
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-07 Tool
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-08 B Suit 1
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-09 G20
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-09 Tool
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-09 Offense
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - Treasurebox Set 5-09 Sv Armor 1
+"Chrysler BLDG Key 5" : {field} Chrysler BLDG - 50F Cockroach Boss Drop
+"Chrysler BLDG Key 5" --> "Chrysler BLDG Key 6"
+class "NYPD #17 Boss+SJ+14RT" 
+"NYPD #17 Boss+SJ+14RT" : {field} NYPD #17 - D4 B1 Weapons Department Super Tool Kit
+class "Cruiser Boss" 
+"Cruiser Boss" : {field} <&lock-unlocked,color=transparent> Cruiser - Deck Daniel's Sacrifice
+"Cruiser Boss" : {method} <&lock-locked> //End Goal Hell's Kitchen//: //**Victory (Tester2)**//
+class "Chrysler BLDG Key 6" 
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-01 Type38 T Card
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-01 Cr Evade
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-01 Sp Armor 2
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-02 Rocket
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-02 MP5SD6
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-03 B Suit 2
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-04 M712
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-05 S12
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-05 PE
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-05 Full Recover
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-05 Cr Armor 1
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-06 Full Cure
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-07 FA-MAS
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-08 Range
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-09 Tool A
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-09 Tool B
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - Treasurebox Set 6-09 Tool C
+"Chrysler BLDG Key 6" : {field} Chrysler BLDG - 60F Giant Enemy Crab EX Boss Drop
+"Chrysler BLDG Key 6" --> "Chrysler BLDG Key 7"
+class "Chrysler BLDG Key 7" 
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-01 PE
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-01 M500-2
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-01 Full Recover
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-01 M500
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-02 Defense
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-03 XM177E2
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-03 Tool
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-03 Range
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-03 Full Cure
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-04 Super Tool
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-04 Cm Armor 2
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-04 Bullet Cap
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-05 B Armor
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-05 M96R
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-05 Super Tool
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-05 Tool
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-06 Type3 T Card
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-07 M203-6
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-07 Offense
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-07 Sv Armor 2
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-08 Eagle T Card
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-08 PE
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-08 Club 5
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - Treasurebox Set 7-08 Cr Armor 2
+"Chrysler BLDG Key 7" : {field} Chrysler BLDG - 70F Queen Bee Boss Drop
+"Chrysler BLDG Key 7" --> "Chrysler BLDG Spire"
+class "Chrysler BLDG Spire" 
+"Chrysler BLDG Spire" : {field} Chrysler BLDG - 77F Spire Maya
+@enduml
