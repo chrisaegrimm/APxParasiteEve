@@ -916,7 +916,7 @@ def create_regular_locations(world: PE1World) -> None:
 
     wh_norq_locations = get_location_names_with_ids(
         [
-        "Warehouse - Outside: Left Chest (Hidden)",
+        "Warehouse - Outside: Left Obscured Chest",
         "Warehouse - Outside: Right Chest",
         "Warehouse - Entrance: Forklift Chest"
         ]
