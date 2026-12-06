@@ -720,8 +720,5 @@ def create_all_items(world: PE1World) -> None:
 
     world.multiworld.itempool += itempool
 
-
-    if world.options.unreasonable_checks:
-
-        starting_precinct_visit = world.create_item("N.Y.P.D. #17 Parking Pass")
-        world.push_precollected(starting_precinct_visit)
+    starting_precinct_visit = world.create_item("N.Y.P.D. #17 Parking Pass")
+    world.push_precollected(starting_precinct_visit)
